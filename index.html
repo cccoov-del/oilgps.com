@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OilGPS: Oil Well Locator with offline lease road directions</title>
+<meta name="description" content="Find any oil well or pad by API number, lease, operator or county. Satellite view, offline county maps and lease road directions built for oilfield truckers. English and Spanish.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="canonical" href="https://oilgps.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OilGPS">
+<meta property="og:title" content="OilGPS: Oil Well Locator">
+<meta property="og:description" content="Find the pad when regular maps can't. Offline lease road directions built for oilfield truckers.">
+<meta property="og:image" content="https://oilgps.com/img/icon-512.png">
+<meta property="og:url" content="https://oilgps.com/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mark" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#E1251B"/><path d="M32 10c-9.4 0-17 7.4-17 16.6C15 38.8 32 54 32 54s17-15.2 17-27.4C49 17.4 41.4 10 32 10z" fill="#fff"/><path d="M32 17.5s-7 8.2-7 12.6a7 7 0 0 0 14 0c0-4.4-7-12.6-7-12.6z" fill="#E1251B"/></symbol>
+    <symbol id="gplay" viewBox="0 0 24 24">
+      <path fill="#00D7FE" d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.6-9.7L3.6 2.3z"/>
+      <path fill="#FFCE00" d="M16.4 15.2 13.2 12l3.2-3.2 3.9 2.2c1.1.6 1.1 1.6 0 2.2l-3.9 2z"/>
+      <path fill="#FF3A44" d="M16.4 15.2 13.2 12l-9.6 9.7c.4.4 1 .4 1.7 0l11.1-6.5z"/>
+      <path fill="#00F076" d="M16.4 8.8 5.3 2.3c-.7-.4-1.3-.4-1.7 0l9.6 9.7 3.2-3.2z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="OilGPS home"><svg class="logo" aria-hidden="true"><use href="#mark"/></svg><span>Oil<b>GPS</b></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="pill" href="#get">Get OilGPS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="get">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Oil well locator · Lease road directions</p>
+      <h1>Find the pad.<br><span>Even with no signal.</span></h1>
+      <p class="lead">Search any well by API number, lease, operator or county. See it on satellite, save the county for offline, and get directions down the lease roads regular maps don't know.</p>
+      <div class="cta">
+        <span class="btn btn-red" aria-disabled="true"><svg aria-hidden="true"><use href="#gplay"/></svg>Coming soon to Google Play</span>
+        <a class="btn btn-ghost" href="#features">See what it does</a>
+      </div>
+      <p class="soon">Android first. Texas and New Mexico (Permian) at launch, then North Dakota, Oklahoma and Colorado.</p>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="map"></div>
+      <svg class="route" viewBox="0 0 280 590" preserveAspectRatio="none">
+        <path d="M40 590 C 60 480, 150 470, 140 380 S 200 260, 210 190" fill="none" stroke="#E7DCC4" stroke-width="14" stroke-linecap="round" opacity=".55"/>
+        <path d="M40 590 C 60 480, 150 470, 140 380 S 200 260, 210 190" fill="none" stroke="#E1251B" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="210" cy="190" r="13" fill="#fff"/><circle cx="210" cy="190" r="7" fill="#E1251B"/>
+      </svg>
+      <div class="turn"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg><div><b>0.4 mi</b><small>Left at the cattle guard</small></div></div>
+      <div class="card"><b>State 24 #3H Pad</b><small>Eddy County, NM · 6 wells</small><br><span class="gate">Gate code saved ✓</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Built for the last mile</h2>
+    <p class="sub">The highway is easy. OilGPS is for the two-track after the cattle guard, where your phone has no bars and the dispatcher's pin is wrong.</p>
+    <div class="grid">
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><h3>Search any well</h3><p>By API number, lease, operator, county or legal description. State regulator data for wells, pads and new permits.</p></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7l6-3 6 3 6-3v13l-6 3-6-3-6 3z"/><path d="M9 4v13M15 7v13"/></svg></div><h3>Satellite view</h3><p>See the pad, the tanks and the road in before you leave the yard. Day and night map styles too.</p></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div><h3>Offline counties</h3><p>Save the counties you work. Search, maps and directions keep working with zero signal.</p></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17h2l3-8h8l3 8h2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Lease road directions</h3><p>Turn-by-turn on lease roads, with a truck mode that keeps big rigs off roads they shouldn't take. Mute the voice anytime.</p></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Private gate codes</h3><p>Save gate codes and notes on each pad. They stay on your phone unless you choose to share them.</p></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Driver tips</h3><p>"Take the second fork." "Cattle guard is out." Short tips from drivers who've been there, voted up or down by the next one.</p></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></div><h3>Share with the crew</h3><p>Send a pad or a whole list by text. It opens right in OilGPS, or shows coordinates for anyone without the app.</p></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div><h3>Plan your run</h3><p>Line up the day's stops and let OilGPS put them in a sensible order.</p></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>English y Español</h3><p>The whole app works in English and Spanish, voice directions included.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="pricing">
+  <div class="wrap">
+    <h2>Try it before you pay</h2>
+    <p class="sub">Search is always free. You get 3 free drives every month. Pay only when you need more.</p>
+    <div class="plans">
+      <div class="plan"><h3>Free</h3><div class="price">$0</div><p>Search every well and pad, satellite view, saved pads, plus 3 drives a month.</p></div>
+      <div class="plan"><h3>Day pass</h3><div class="price">$2.99 <small>/ 24 h</small></div><p>Unlimited drives for one day. No subscription.</p></div>
+      <div class="plan hot"><h3>Pro</h3><div class="price">$9.99 <small>/ month</small></div><p>Unlimited drives. Or $79 a year. Cancel anytime in Google Play.</p></div>
+      <div class="plan"><h3>Crew</h3><div class="price">$39 <small>/ month</small></div><p>For crews and small fleets.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="es">
+  <div class="wrap">
+    <h2>Encuentra la locación. Sin señal.</h2>
+    <p class="sub" style="color:#3F4148">Busca cualquier pozo por número API, lease, operador o condado. Vista satelital, mapas sin conexión y rutas por caminos de lease para choferes del campo petrolero. Toda la app en español.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <p class="sub">Short answers. Email us if yours isn't here.</p>
+    <details><summary>Do I need an account?</summary><p>No. There's no sign-up and nothing to log in to. Your saved pads, gate codes and notes live on your phone.</p></details>
+    <details><summary>Does it work with no signal?</summary><p>Yes, for the counties you save. Download them over Wi-Fi or a good signal, and search, maps and directions keep working out in the field.</p></details>
+    <details><summary>Where does the well data come from?</summary><p>Public records from state regulators such as the Texas Railroad Commission and the New Mexico Oil Conservation Division. Roads come from OpenStreetMap. Always follow posted signs, operator rules and site safety instructions.</p></details>
+    <details><summary>Who sees my gate codes?</summary><p>Nobody, unless you share them. If you share a crew list and choose to include gate codes, the people with that link can see them. Shared lists expire after 30 days.</p></details>
+    <details><summary>Is OilGPS on iPhone?</summary><p>Android comes first. iPhone is planned.</p></details>
+    <details><summary>Is OilGPS affiliated with any operator?</summary><p>No. OilGPS is an independent app made by Voratille Apps.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="OilGPS home"><svg class="logo" aria-hidden="true"><use href="#mark"/></svg><span>Oil<b>GPS</b></span></a>
+    <nav aria-label="Footer">
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="mailto:hello@oilgps.com">Contact</a>
+    </nav>
+    <p class="note">© <span class="year">2026</span> Voratille Apps. OilGPS is a navigation aid. Directions and well locations can be wrong; always follow posted signs, operator rules and site safety instructions.</p>
+  </div>
+</footer>
+<script>document.querySelectorAll('.year').forEach(e=>e.textContent=new Date().getFullYear())</script>
+</body>
+</html>
